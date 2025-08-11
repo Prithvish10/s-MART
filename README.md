@@ -60,8 +60,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/yourusername/s-mart-inventory.git
-cd s-mart-inventory
+git clone https://github.com/yourusername/s-MART.git
+cd s-MART
 ```
 
 ### 2. Install Backend Dependencies
